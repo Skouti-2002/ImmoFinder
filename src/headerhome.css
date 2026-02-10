@@ -1,0 +1,24 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.header{
+    background:linear-gradient(to top, rgb(150, 184, 222) ,rgb(192, 237, 252));
+    height: 55px;
+    padding: 35px;
+   
+}
+.header h3{
+    font-size: 35px;
+     color: rgb(24, 24, 188);
+}
+.header div{
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 400px;
+}
+.header div p:hover{
+    color: blue;
+    cursor:pointer;
+}

@@ -1,0 +1,28 @@
+/* src/components/SearchBar.css */
+.search {
+  display: flex;
+  gap: 15px;
+  padding: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #fff;
+  margin: 20px auto;
+  margin-top: 50px;
+  border-radius: 12px;
+  max-width: 900px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.search select {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search select:hover {
+  border-color: #0d6efd;
+}

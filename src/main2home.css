@@ -1,0 +1,28 @@
+.main2{
+    width: 50%;
+    color: rgb(255, 255, 255);
+    transform: translate(340px,50px);
+}
+.formation{
+    background-color: rgb(152, 151, 151);
+    height: 200px;
+    border: none;
+    border-radius: 15px;
+    padding:10px 0 0 15px;
+    font-size: 20px;
+}
+.formation div h3{
+    margin-top: 10px;
+}
+.delet{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(208, 201, 201);
+    border: none;
+    border-radius: 10px;
+    margin: 50px 0 0 40%;
+    cursor:pointer;
+}
+.delet:hover{
+    box-shadow: rgb(85, 84, 84) 0.5px 0.5px 10px;
+} 

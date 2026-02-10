@@ -1,0 +1,92 @@
+/* Reset بسيط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* الحاوية الرئيسية */
+.dashbord {
+    width: 100%;
+    height: 55px;
+    background: rgba(91, 91, 99, 0.85);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* العنوان */
+.dashbord h3 {
+    color: #f5c16c;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* اللائحة */
+.dashbord ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+/* عناصر اللائحة */
+.dashbord ul li {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Hover */
+.dashbord ul li:hover {
+    color: #f5c16c;
+}
+
+/* خط تحت العنصر عند hover */
+.dashbord ul li::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #f5c16c;
+    transition: width 0.3s ease;
+}
+
+.dashbord ul li:hover::after {
+    width: 100%;
+}
+.menu li a {
+  text-decoration: none; /* تحيد underline */
+  color: inherit;        /* باش ياخد اللون ديال النص */
+}
+
+.menu li a:hover {
+  text-decoration: none; /* تحيد underline حتى على hover */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .dashbord {
+        padding: 0 20px;
+    }
+
+    .dashbord ul {
+        gap: 15px;
+    }
+
+    .dashbord ul li {
+        font-size: 14px;
+    }
+}
